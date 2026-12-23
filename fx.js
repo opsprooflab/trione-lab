@@ -1,5 +1,5 @@
 // 換行業的全螢幕轉場：紙張風暴、鐵捲門、像素方塊、鉛筆塗滿再撕開
-(()=>{const RM=matchMedia('(prefers-reduced-motion:reduce)').matches,D=document,H=D.documentElement,P={index:0,apply:0,flow:1,earn:2,learn:3},NM=['服務業','製造業','剛創業','教育業'],BG=['#f2a51f','#2a3a4e','#27344b','#1557ff'],F='"Noto Sans TC","Noto Sans CJK TC",sans-serif';
+(()=>{const RM=matchMedia('(prefers-reduced-motion:reduce)').matches,D=document,H=D.documentElement,P={index:0,apply:0,flow:1,earn:2,learn:3},NM=['服務業','製造業','剛創業','學生老師'],BG=['#f2a51f','#2a3a4e','#27344b','#1557ff'],F='"Noto Sans TC","Noto Sans CJK TC",sans-serif';
 const role=u=>{const m=/(index|apply|flow|earn|learn)(-track)?\.html/.exec(u);return m?[P[m[1]],!!m[2]]:null},me=()=>role(location.pathname)||[0,false];
 let st;try{st=JSON.parse(sessionStorage['trione-fx']||'null');delete sessionStorage['trione-fx']}catch(e){}
 const rnd=s=>{s=Math.sin(s*127.1)*43758.5453;return s-Math.floor(s)},cl=v=>v<0?0:v>1?1:v,out=t=>1-(1-t)**3,inn=t=>t*t*t,back=t=>{const c=1.9;return 1+(c+1)*(t-1)**3+c*(t-1)**2};
