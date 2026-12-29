@@ -42,4 +42,4 @@ const $=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)],esc
 
 const A=['問生管','問現場','在包裝吧','早上看過','還沒進來'],P=$$('.pn'),H=$('.hm');let n=0,tm,ok=0;P.forEach((p,i)=>p.style.setProperty('--i',i));
 const d=()=>{const x=new Date();x.setDate(x.getDate()+2);$('#h').textContent=ok?`${x.getMonth()+1}/${x.getDate()} 出貨`:n>=5?'還是不知道':'「我的貨到哪了？」';H.classList.toggle('ok',!!ok);P.forEach((p,i)=>{const t=ok||i>=n?'':A[i],e=p.firstElementChild;if(e.textContent!==t)e.textContent=t});$('#go').textContent=ok?'做我的進度表 →':n>=5?'把五個人接起來':n?'問了 '+n+' 個人':'幫客人問'};
-$('#go').onclick=()=>{if(ok){location.href='flow-track.html';return}if(n>=5){ok=1;d();return}if(tm)return;const f=()=>{n++;d();if(n>=5){clearInterval(tm);tm=0}};f();tm=setInterval(f,RM?60:480)};</script></body></html>
+$('#go').onclick=()=>{if(ok){location.href='flow-track.html';return}if(n>=5){ok=1;d();return}if(tm)return;const f=()=>{n++;d();if(n>=5){clearInterval(tm);tm=0}};f();tm=setInterval(f,RM?60:480)};</script><script src="film.js"></script></body></html>

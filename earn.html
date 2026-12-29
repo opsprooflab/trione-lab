@@ -44,4 +44,4 @@ let m=0,tm,ck=540;const G=$('#go'),P=$$('.pn4'),NM=P.map(e=>e.lastElementChild.t
 const O=Solo($('#cv'),n,{sc:$('#scr'),btn:G,bot:p=>p?G.offsetHeight+34:4});RM?O.still(70):O.start();
 if(!RM){const c=setInterval(()=>{if(tm||m)return clearInterval(c);ck=ck>=1435?540:ck+5;$('#tm').textContent=String(Math.floor(ck/60)).padStart(2,'0')+':'+String(ck%60).padStart(2,'0')},60)}
 const d=()=>{P.forEach((e,i)=>{e.classList.toggle('on',pg(i)>=1);e.lastElementChild.textContent=pg(i)>0&&pg(i)<1?Math.round(pg(i)*100)+'%':NM[i]});$('#h').textContent=m>=60?'講清楚一次，四樣都有':'講清楚一次…';G.style.setProperty('--m',m/60*100+'%');G.textContent=m>=60?'做我的 →':'AI 在做了…'};
-G.onclick=()=>{if(m>=60){location.href='earn-track.html';return}if(tm)return;$('#scr').classList.add('lt1');if(RM){m=60;d();O.still(80);return}tm=setInterval(()=>{m++;d();if(m>=60)clearInterval(tm)},85);d()};</script></body></html>
+G.onclick=()=>{if(m>=60){location.href='earn-track.html';return}if(tm)return;$('#scr').classList.add('lt1');if(RM){m=60;d();O.still(80);return}tm=setInterval(()=>{m++;d();if(m>=60)clearInterval(tm)},85);d()};</script><script src="film.js"></script></body></html>
