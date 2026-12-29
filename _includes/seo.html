@@ -1,0 +1,13 @@
+{%- assign s = nil -%}{%- if page.k -%}{%- assign key = page.k | replace: '-', '_' -%}{%- assign s = site.data.seo[key] -%}{%- endif -%}
+{%- assign t = s.title | default: page.seo_title | default: page.title | default: site.title -%}
+{%- assign d = s.description | default: page.description | default: "" -%}
+{%- assign im = page.cover | default: site.data.site.share_image -%}
+{%- assign cu = page.url | replace: '/index.html', '/' | absolute_url -%}
+{%- unless site.open_index -%}<meta name="robots" content="noindex,nofollow">{%- endunless -%}
+<title>{{ t | strip_html | escape_once }}</title>
+<meta name="description" content="{{ d | strip_html | strip_newlines | escape_once }}">
+<link rel="canonical" href="{{ cu }}">
+<meta property="og:title" content="{{ t | strip_html | escape_once }}"><meta property="og:description" content="{{ d | strip_html | strip_newlines | escape_once }}"><meta property="og:url" content="{{ cu }}"><meta property="og:site_name" content="{{ site.title }}"><meta property="og:type" content="{% if page.collection == 'articles' %}article{% else %}website{% endif %}">
+{%- if im and im != "" -%}<meta property="og:image" content="{{ im | absolute_url }}"><meta name="twitter:card" content="summary_large_image">{%- endif -%}
+{%- assign gv = site.data.site.google_verify -%}{%- if gv and gv != "" -%}<meta name="google-site-verification" content="{{ gv | escape }}">{%- endif -%}
+{%- assign ga = site.data.site.ga_id -%}{%- if ga and ga != "" -%}<script async src="https://www.googletagmanager.com/gtag/js?id={{ ga | url_encode }}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config',{{ ga | jsonify }})</script>{%- endif -%}
