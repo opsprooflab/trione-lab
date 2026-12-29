@@ -30,6 +30,15 @@ content:
       - {name: description, label: 搜尋描述, type: text, required: true, description: "出現在 Google 結果和文章最前面，約 60～80 字"}
       - {name: date, label: 日期, type: date, required: true}
       - {name: cover, label: 封面圖（也是分享圖）, type: image}
+      - {name: updated, label: 更新日期（改過內容才填）, type: date}
+      - name: tool
+        label: 小工具
+        type: select
+        options:
+          values:
+            - {value: progress, label: 生產進度準不準}
+            - {value: tax, label: 接案營業稅試算}
+            - {value: invoice, label: 幾張發票要給 AI}
       - {name: published, label: 公開, type: boolean, default: false}
       - {name: body, label: 內文, type: rich-text, description: 用「標題 2」分段，每一段會變成一頁}
       - name: faq
@@ -39,6 +48,55 @@ content:
         fields:
           - {name: q, label: 問題, type: string, required: true}
           - {name: a, label: 回答, type: text, required: true}
+      - name: sources
+        label: 資料來源
+        type: object
+        list: true
+        fields:
+          - {name: t, label: 名稱, type: string, required: true}
+          - {name: u, label: 網址, type: string, required: true}
+  - name: plan
+    label: 題目表（誰寫哪一題）
+    description: 動筆前先在這裡把「誰寫」選自己。已經有人的題目不要重寫。
+    type: file
+    path: _data/plan.yml
+    format: yaml
+    fields:
+      - name: items
+        label: 題目
+        type: object
+        list: true
+        fields:
+          - {name: title, label: 題目, type: string, required: true}
+          - {name: keyword, label: 關鍵字, type: string}
+          - name: industry
+            label: 行業
+            type: select
+            options:
+              values:
+                - {value: apply, label: 服務業}
+                - {value: flow, label: 製造業}
+                - {value: earn, label: 剛創業}
+                - {value: learn, label: 文教業}
+          - name: owner
+            label: 誰寫
+            type: select
+            options:
+              values:
+                - {value: none, label: 還沒有人}
+                - {value: amy, label: Amy}
+                - {value: bin, label: Bin}
+          - name: status
+            label: 狀態
+            type: select
+            options:
+              values:
+                - {value: idea, label: 想寫}
+                - {value: draft, label: 寫作中}
+                - {value: live, label: 已上線}
+                - {value: drop, label: 不寫了}
+          - {name: slug, label: 文章網址代號, type: string}
+          - {name: note, label: 備註, type: text}
   - name: seo
     label: 各頁標題與描述
     type: file
