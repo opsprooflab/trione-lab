@@ -1,0 +1,4 @@
+apply: {n: 服務業, c: "#f2a51f", f: "#17171b"}
+flow: {n: 製造業, c: "#1557ff", f: "#ffffff"}
+earn: {n: 剛創業, c: "#5a22e0", f: "#ffffff"}
+learn: {n: 文教業, c: "#1f5a43", f: "#ffffff"}
