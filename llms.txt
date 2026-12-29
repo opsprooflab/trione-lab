@@ -1,0 +1,13 @@
+---
+---
+# {{ site.title }}
+> 服務業、製造業、剛創業、文教業，把每天重複的事交給 AI 的做法與免費小工具。編輯：Bin Chang
+
+## 文章
+{% for a in site.articles %}- [{{ a.title }}]({{ a.url | absolute_url }}): {{ a.description }}
+{% endfor %}
+## 四個行業
+- [服務業：單據自動分類]({{ '/apply.html' | absolute_url }})
+- [製造業：貨到哪了]({{ '/flow.html' | absolute_url }})
+- [剛創業：一個人做官網和頻道]({{ '/earn.html' | absolute_url }})
+- [文教業：一頁看懂結構]({{ '/learn.html' | absolute_url }})

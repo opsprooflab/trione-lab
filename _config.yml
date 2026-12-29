@@ -5,8 +5,8 @@ baseurl: "/trione-lab"
 lang: zh-Hant
 timezone: Asia/Taipei
 future: true
-# 要開放 Google 收錄時改成 true
-open_index: false
+# true＝開放 Google 收錄
+open_index: true
 collections:
   articles:
     output: true
