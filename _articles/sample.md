@@ -4,8 +4,7 @@ slug: sample
 industry: apply
 description: 這一句會出現在 Google 搜尋結果，也會放在文章最前面。用一兩句直接回答讀者的問題。
 date: 2026-12-29
-cover: ""
-published: false
+published: true
 faq:
   - q: 這裡寫讀者會問的問題
     a: 這裡寫直接的回答。
