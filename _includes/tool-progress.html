@@ -1,0 +1,4 @@
+<h2 id="tool">填你自己的數字</h2>
+<div class="tl" id="tp"><label>幾個部門各填一欄<input type="number" inputmode="numeric" id="tp1" min="1" max="12" value="5"></label><label>每個人準時更新的機會 %<input type="number" inputmode="decimal" id="tp2" min="50" max="100" value="95"></label><label>現在有幾張單在跑<input type="number" inputmode="numeric" id="tp3" min="1" max="999" value="30"></label>
+<p class="rs"><b id="tpa">77%</b><span>每人填一欄，整列都對</span></p><p class="rs"><b id="tpb">約 7 張</b><span>同一時間至少錯一格的單</span></p><p class="rs ok"><b id="tpc">約 2 張</b><span>改成只記現在在哪一站</span></p></div>
+<script>(()=>{const g=i=>document.getElementById(i),f=()=>{const n=Math.min(12,Math.max(1,+g('tp1').value||1)),p=Math.min(100,Math.max(0,+g('tp2').value||0))/100,m=Math.max(1,+g('tp3').value||1),q=Math.pow(p,n);g('tpa').textContent=Math.round(q*100)+'%';g('tpb').textContent='約 '+Math.round(m*(1-q))+' 張';g('tpc').textContent='約 '+Math.round(m*(1-p))+' 張'};g('tp').addEventListener('input',f);f()})()</script>

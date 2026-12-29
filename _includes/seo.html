@@ -1,7 +1,7 @@
 {%- assign s = nil -%}{%- if page.k -%}{%- assign key = page.k | replace: '-', '_' -%}{%- assign s = site.data.seo[key] -%}{%- endif -%}
 {%- assign t = s.title | default: page.seo_title | default: page.title | default: site.title -%}
 {%- assign d = s.description | default: page.description | default: "" -%}
-{%- assign im = page.cover | default: site.data.site.share_image -%}
+{%- assign im = page.cover | default: site.data.site.share_image -%}{%- if im == nil or im == "" -%}{%- assign im = '/og.jpg' -%}{%- endif -%}
 {%- assign cu = page.url | replace: '/index.html', '/' | absolute_url -%}
 {%- unless site.open_index -%}<meta name="robots" content="noindex,nofollow">{%- endunless -%}
 <title>{{ t | strip_html | escape_once }}</title>

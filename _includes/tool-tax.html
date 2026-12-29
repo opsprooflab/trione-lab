@@ -1,0 +1,4 @@
+<h2 id="tool">填這個月的收入</h2>
+<div class="tl" id="tt"><label>接案、服務（勞務）元<input type="number" inputmode="numeric" id="tt1" min="0" step="1000" value="30000"></label><label>賣商品（貨物）元<input type="number" inputmode="numeric" id="tt2" min="0" step="1000" value="40000"></label>
+<p class="rs"><b id="tta">60%＋40%</b><span>各占起徵點多少</span></p><p class="rs"><b id="ttb">100%</b><span id="ttc">到線了，這個月就要去辦稅籍登記</span></p><p class="nt">試算只看營業稅起徵點。執行業務者的專業性勞務不算在內，有實體店面的照一般規定，身分以國稅局認定為準。</p></div>
+<script>(()=>{const g=i=>document.getElementById(i),v=i=>Math.max(0,+g(i).value||0),f=()=>{const a=v('tt1')/50000*100,b=v('tt2')/100000*100,s=a+b,r=x=>(Math.floor(x*10+1e-6)/10)+'%';g('tta').textContent=r(a)+'＋'+r(b);g('ttb').textContent=r(s);g('ttc').textContent=s>=100-1e-9?'到線了，這個月就要去辦稅籍登記':'還沒到線，可以暫時不辦'};g('tt').addEventListener('input',f);f()})()</script>

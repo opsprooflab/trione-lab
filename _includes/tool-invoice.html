@@ -1,0 +1,4 @@
+<h2 id="tool">算算看你要 AI 讀幾張</h2>
+<div class="tl" id="ti"><label>一個月全部幾張單據<input type="number" inputmode="numeric" id="ti1" min="0" value="200"></label><label>其中有打公司統編的電子發票<input type="number" inputmode="numeric" id="ti2" min="0" value="120"></label><label>手打一張要幾分鐘<input type="number" inputmode="decimal" id="ti3" min="0" step="0.5" value="1"></label>
+<p class="rs ok"><b id="tia">120 張</b><span>直接下載，不用辨識</span></p><p class="rs"><b id="tib">80 張</b><span>才需要拍照給 AI 讀</span></p><p class="rs"><b id="tic">120 分鐘</b><span>每月少打的時間（換成你的數字）</span></p></div>
+<script>(()=>{const g=i=>document.getElementById(i),v=i=>Math.max(0,+g(i).value||0),f=()=>{const t=v('ti1'),e=Math.min(t,v('ti2'));g('tia').textContent=e+' 張';g('tib').textContent=(t-e)+' 張';g('tic').textContent=Math.round(e*v('ti3'))+' 分鐘'};g('ti').addEventListener('input',f);f()})()</script>
