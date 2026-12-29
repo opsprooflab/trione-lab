@@ -104,4 +104,4 @@ $('h1').onclick=()=>{fun((at+1)%4);loop(6000)};
 const K=D.map(d=>d[3]),nt=(performance.getEntriesByType('navigation')[0]||{}).type,hk=K.indexOf(location.hash.slice(1));let sv=-1;try{sv=+(sessionStorage['trione-at']??-1)}catch(e){}
 if(hk>=0)history.replaceState(null,'',location.pathname+location.search);
 if(nt!=='reload'&&hk>=0)fun(hk);else if(nt==='back_forward'&&sv>=0)fun(sv);else slam(Math.floor(Math.random()*4));loop(4600);
-</script></body></html>
+</script><script src="film.js"></script></body></html>
