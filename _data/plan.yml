@@ -1,0 +1,50 @@
+items:
+  - title: 生產進度表用 Excel，為什麼總是不準？
+    keyword: 生產進度表 excel
+    industry: flow
+    owner: bin
+    status: live
+    slug: production-progress-excel-not-accurate
+    note: ""
+  - title: AI 接案賺錢要繳營業稅嗎？接案加賣東西要合起來算
+    keyword: AI 接案 稅
+    industry: earn
+    owner: bin
+    status: live
+    slug: ai-freelance-business-tax-threshold
+    note: 每年 1 月確認起徵點有沒有改
+  - title: AI 發票辨識準嗎？先算有幾張根本不用辨識
+    keyword: AI 發票 辨識
+    industry: apply
+    owner: bin
+    status: live
+    slug: ai-invoice-recognition-which-to-scan
+    note: ""
+  - title: 學 AI 要學什麼
+    keyword: 學 AI 要學什麼
+    industry: learn
+    owner: none
+    status: idea
+    slug: ""
+    note: 文教業還沒有文章，先做這一格
+  - title: AI 工作流程自動化是什麼
+    keyword: AI 工作流程自動化
+    industry: flow
+    owner: none
+    status: idea
+    slug: ""
+    note: ""
+  - title: AI 接案平台怎麼選
+    keyword: AI 接案平台
+    industry: earn
+    owner: none
+    status: idea
+    slug: ""
+    note: ""
+  - title: 電子發票進項怎麼下載
+    keyword: 電子發票 進項 下載
+    industry: apply
+    owner: none
+    status: idea
+    slug: ""
+    note: ""
