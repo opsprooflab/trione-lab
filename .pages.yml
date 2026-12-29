@@ -1,0 +1,110 @@
+media:
+  input: uploads
+  output: /uploads
+  categories: [image]
+content:
+  - name: articles
+    label: 文章
+    description: 寫好後把「公開」打開並儲存，約 1～2 分鐘後上線。
+    type: collection
+    path: _articles
+    filename: "{fields.slug}.md"
+    format: yaml-frontmatter
+    view:
+      fields: [title, industry, published, date]
+      default: {sort: date, order: desc}
+    fields:
+      - {name: title, label: 標題, type: string, required: true, description: 讀者會搜尋的問法}
+      - {name: slug, label: 網址代號, type: string, required: true, description: "只用小寫英文、數字和 -，例如 auto-sort-receipts。上線後不要再改。", pattern: {regex: "^[a-z0-9]+(-[a-z0-9]+)*$", message: "只能用小寫英文、數字和 -"}}
+      - name: industry
+        label: 行業
+        type: select
+        required: true
+        default: apply
+        options:
+          values:
+            - {value: apply, label: 服務業}
+            - {value: flow, label: 製造業}
+            - {value: earn, label: 剛創業}
+            - {value: learn, label: 文教業}
+      - {name: description, label: 搜尋描述, type: text, required: true, description: "出現在 Google 結果和文章最前面，約 60～80 字"}
+      - {name: date, label: 日期, type: date, required: true}
+      - {name: cover, label: 封面圖（也是分享圖）, type: image}
+      - {name: published, label: 公開, type: boolean, default: false}
+      - {name: body, label: 內文, type: rich-text, description: 用「標題 2」分段，每一段會變成一頁}
+      - name: faq
+        label: 常見問題
+        type: object
+        list: true
+        fields:
+          - {name: q, label: 問題, type: string, required: true}
+          - {name: a, label: 回答, type: text, required: true}
+  - name: seo
+    label: 各頁標題與描述
+    type: file
+    path: _data/seo.yml
+    format: yaml
+    fields:
+      - name: index
+        label: 入口頁
+        type: object
+        fields:
+          - {name: title, label: 搜尋標題, type: string, required: true}
+          - {name: description, label: 搜尋描述, type: text, required: true}
+      - name: apply
+        label: 服務業首頁
+        type: object
+        fields:
+          - {name: title, label: 搜尋標題, type: string, required: true}
+          - {name: description, label: 搜尋描述, type: text, required: true}
+      - name: flow
+        label: 製造業首頁
+        type: object
+        fields:
+          - {name: title, label: 搜尋標題, type: string, required: true}
+          - {name: description, label: 搜尋描述, type: text, required: true}
+      - name: earn
+        label: 剛創業首頁
+        type: object
+        fields:
+          - {name: title, label: 搜尋標題, type: string, required: true}
+          - {name: description, label: 搜尋描述, type: text, required: true}
+      - name: learn
+        label: 文教業首頁
+        type: object
+        fields:
+          - {name: title, label: 搜尋標題, type: string, required: true}
+          - {name: description, label: 搜尋描述, type: text, required: true}
+      - name: apply_track
+        label: 服務業內容頁
+        type: object
+        fields:
+          - {name: title, label: 搜尋標題, type: string, required: true}
+          - {name: description, label: 搜尋描述, type: text, required: true}
+      - name: flow_track
+        label: 製造業內容頁
+        type: object
+        fields:
+          - {name: title, label: 搜尋標題, type: string, required: true}
+          - {name: description, label: 搜尋描述, type: text, required: true}
+      - name: earn_track
+        label: 剛創業內容頁
+        type: object
+        fields:
+          - {name: title, label: 搜尋標題, type: string, required: true}
+          - {name: description, label: 搜尋描述, type: text, required: true}
+      - name: learn_track
+        label: 文教業內容頁
+        type: object
+        fields:
+          - {name: title, label: 搜尋標題, type: string, required: true}
+          - {name: description, label: 搜尋描述, type: text, required: true}
+  - name: site
+    label: 追蹤碼與分享圖
+    type: file
+    path: _data/site.yml
+    format: yaml
+    fields:
+      - {name: google_verify, label: Search Console 驗證碼, type: string, description: 只貼 content 裡面那一串}
+      - {name: ga_id, label: GA4 評估 ID, type: string, description: "G- 開頭", pattern: {regex: "^(G-[A-Z0-9]+)?$", message: "要是 G- 開頭的 ID"}}
+      - {name: share_image, label: 預設分享圖, type: image}
