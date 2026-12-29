@@ -1,0 +1,8 @@
+---
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{% assign ks = "index,apply,flow,earn,learn,apply-track,flow-track,earn-track,learn-track" | split: "," %}{% for k in ks %}<url><loc>{% if k == "index" %}{{ '/' | absolute_url }}{% else %}{{ '/' | append: k | append: '.html' | absolute_url }}{% endif %}</loc></url>
+{% endfor %}{% if site.articles.size > 0 %}<url><loc>{{ '/articles.html' | absolute_url }}</loc></url>
+{% endif %}{% for a in site.articles %}<url><loc>{{ a.url | absolute_url }}</loc></url>
+{% endfor %}</urlset>

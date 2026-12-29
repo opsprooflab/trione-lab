@@ -1,0 +1,7 @@
+---
+layout: article
+title: 文章
+seo_title: "文章｜㗊品 AI 應用實驗室"
+description: "服務業、製造業、剛創業、文教業，把重複的事交給 AI 的做法。"
+---
+{% assign ks = "apply,flow,earn,learn" | split: "," %}{% for k in ks %}{% assign l = site.articles | where: "industry", k | sort: "date" | reverse %}{% if l.size > 0 %}<h2>{{ site.data.role[k].n }}</h2><ul class="ls">{% for a in l %}<li><a href="{{ a.url | relative_url }}">{{ a.title | escape }}<small>{{ a.date | date: "%Y.%m.%d" }}</small></a></li>{% endfor %}</ul>{% endif %}{% endfor %}{% if site.articles.size == 0 %}<p>文章準備中。</p>{% endif %}

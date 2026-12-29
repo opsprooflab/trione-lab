@@ -1,0 +1,17 @@
+# 網站設定（後台看不到這一份）
+title: "㗊品 AI 應用實驗室"
+url: "https://opsprooflab.github.io"
+baseurl: "/trione-lab"
+lang: zh-Hant
+timezone: Asia/Taipei
+future: true
+# 要開放 Google 收錄時改成 true
+open_index: false
+collections:
+  articles:
+    output: true
+    permalink: /a/:title.html
+defaults:
+  - scope: {path: "", type: articles}
+    values: {layout: article}
+exclude: [README.md, uploads/README.md]
