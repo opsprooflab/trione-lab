@@ -11,3 +11,6 @@
 - [製造業：貨到哪了]({{ '/flow.html' | absolute_url }})
 - [剛創業：一個人做官網和頻道]({{ '/earn.html' | absolute_url }})
 - [文教業：一頁看懂結構]({{ '/learn.html' | absolute_url }})
+
+## 免費技能包
+- [㗊品 TRIONE 技能包（GitHub）](https://github.com/opsprooflab/trione-skills): 把簡報、標準作業或一個點子做成兩頁網站，有中文版和英文版，Claude、ChatGPT、Gemini 都能用，授權 CC BY 4.0
