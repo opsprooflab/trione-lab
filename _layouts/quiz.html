@@ -62,7 +62,7 @@ dialog{margin:auto;width:min(620px,92vw);max-height:92dvh;overflow:auto;border:4
 // 網址：#q1–#q5 是題目；#r-11010 是結果，1＝有、0＝還沒，由下往上
 let A=[],at=0,seen=0;const put=h=>{location.hash=h};
 // 人數：只送「打開」「做完」，不送答案；?nt=1 不算。每台裝置每天各算一次
-const hn=/[?&]from=hn\b/.test(location.search)||sessionStorageGet('qz-hn');function sessionStorageGet(k){try{return sessionStorage.getItem(k)}catch(e){}}
+const hn=/[?&]from=hn\b/.test(location.search)||/^https?:\/\/news\.ycombinator\.com(\/|$)/.test(document.referrer)||sessionStorageGet('qz-hn');function sessionStorageGet(k){try{return sessionStorage.getItem(k)}catch(e){}}
 try{if(hn)sessionStorage.setItem('qz-hn','1')}catch(e){}
 function hit(s){try{if(localStorage.getItem('vc-nt'))return;const d=new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Taipei'});for(const c of hn?[s,s+'-hn']:[s]){const k='vc-'+c+'-'+d;if(localStorage.getItem(k))continue;localStorage.setItem(k,'1');fetch('https://script.google.com/macros/s/AKfycbwaaGDeiywcLvpfQLHhl3dVi9zabM7cCq-796dW2G9WqoSPL6oQMo26179zSe8xPeps/exec',{method:'POST',mode:'no-cors',keepalive:true,body:JSON.stringify({s:c})})}}catch(e){}}
 const floor=()=>{const i=A.indexOf(0);return i<0?5:i};
