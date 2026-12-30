@@ -1,0 +1,85 @@
+---
+layout: quiz
+lang: en
+title: Which floor of AI are you on?
+seo_title: "Which floor of AI are you on? Five yes/no questions"
+description: "Five yes/no questions, about 30 seconds, no sign-up. See how far up you use AI and get one prompt to copy for the next floor."
+cover: /quiz-og-en.jpg
+q:
+  - {name: Ask, q: "asked an AI a question?", eg: "Looked something up, translated, got an opinion"}
+  - {name: Edit, q: "pasted in your own work and had it changed?", eg: "An email, meeting notes, a table, some code"}
+  - {name: Finish, q: "finished a whole thing with it, and used it for real?", eg: "A web page, a slide deck, a script, a quote"}
+  - {name: Repeat, q: "run the same saved prompt on the same job, twice or more?", eg: "A weekly report, customer replies, code review"}
+  - {name: Hand over, q: "made something other people now use without your help?", eg: "Coworkers, customers, students"}
+r:
+  - t: "You're in the lobby"
+    s: "No AI in the last 30 days. That's fine. One question gets you upstairs."
+    h: "To reach 1F: paste this into any free AI"
+    p: "My job is [fill in]. Ask me three questions, one at a time. Then tell me which task I repeat every day is the best one to hand to you first."
+    a: "No account yet? Official links →"
+    u: https://opsprooflab.github.io/trione/en/read.html#p2-3-3
+  - t: "You're on 1F: Ask"
+    s: "You ask, it answers. The work is still all yours."
+    h: "To reach 2F: have it change something of yours"
+    p: "Here are my meeting notes from today. Sort them into four columns: decision, to-do, owner, deadline. If something is unclear, write \"to confirm\". Don't fill gaps yourself. [paste here, swap names for initials]"
+    a: "In the book: what to say →"
+    u: https://opsprooflab.github.io/trione/en/read.html#p7-2-4
+  - t: "You're on 2F: Edit"
+    s: "It does one part. You still pick up the rest."
+    h: "To reach 3F: finish one whole page with it"
+    p: "I want a one-page website about [what you make or sell] for [who]. First show me an outline with 4 to 6 parts. When I say OK, give me one complete HTML file that fits one screen on both phone and desktop."
+    a: "In the book: start from one idea →"
+    u: https://opsprooflab.github.io/trione/en/read.html#p4-1-4
+  - t: "You're on 3F: Finish"
+    s: "You can finish a whole thing. Next time, you explain it all again."
+    h: "To reach 4F: save how you did it"
+    p: "Turn what we just did into a prompt I can reuse: what I paste in first, the order you work in, and three things to check at the end. Mark the parts that change each time with [ ]."
+    a: "A working example: free skill pack →"
+    u: https://opsprooflab.github.io/trione/en/read.html#p13-3-3
+  - t: "You're on 4F: Repeat"
+    s: "You have a method that works. Right now only you can run it."
+    h: "To reach 5F: make it work without you"
+    p: "Rewrite this so a first-time user can run it. Start with one sentence on what it does. Remove names, phone numbers and accounts. List the three places a beginner will get stuck, with a one-line fix for each."
+    a: "In the book: put it online in four taps →"
+    u: https://opsprooflab.github.io/trione/en/read.html#p11-4-3
+  - t: "You're on 5F: Hand over"
+    s: "Other people use what you made, without you. All five lights are on."
+    h: "To stay on 5F: find where people get stuck"
+    p: "I made this and other people use it. Act as a first-time user and walk through it from the start. Tell me the three steps where you would most likely get stuck, and how to fix each one. [paste here]"
+    a: "A working example: free skill pack →"
+    u: https://github.com/opsprooflab/trione-skills
+t:
+  home: https://opsprooflab.github.io/trione/en/
+  home_label: TRIONE, free book
+  other: quiz.html
+  other_lang: zh-Hant
+  other_name: 中文
+  floors: Five floors
+  lobby: Lobby
+  lobby_sign: Lobby
+  lead: "In the last 30 days, have you…"
+  "yes": "Yes"
+  "no": Not yet
+  back: ← Back
+  gap: "Some lights above you are on, but %F is still dark, so you stop here for now. Fill it in and you jump up."
+  copy: Copy this prompt
+  copied: Copied
+  fail: Select the text to copy
+  links_title: Go build one, free
+  links:
+    - {n: Free book, u: "https://opsprooflab.github.io/trione/en/", c: "#fff", f: "#17171b"}
+    - {n: Free skill pack, u: "https://github.com/opsprooflab/trione-skills", c: "#1557ff", f: "#fff"}
+  free: []
+  share: Send to a friend
+  share_text: "%. Which floor of AI are you on? Five questions:"
+  shared: Link copied
+  how: How is this scored?
+  how_text:
+    - "Each floor checks one thing: did you do it in the last 30 days, yes or not yet."
+    - "Count up from 1F. Your floor is where the unbroken run of lights ends. One dark floor stops the count, even if there are lights above it."
+    - "Why this order: each floor saves more work. First an answer, then a part, then a whole thing, then every repeat, then other people's work too."
+    - "The order is our opinion, not a validated scale, and higher isn't better for everyone. If 2F covers what you need, stay there."
+    - "Your answers never leave your browser. We only count how many people open this page and how many finish."
+  close: Got it
+  again: Start over
+---

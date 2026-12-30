@@ -26,6 +26,9 @@ b.onclick=()=>{v.classList.add('on');m.currentTime=0;const p=m.play();p&&p.catch
 v.querySelector('.x').onclick=shut;v.onclick=e=>{if(e.target===v)shut()};addEventListener('keydown',e=>{if(e.key==='Escape'&&v.classList.contains('on'))shut()});
 const put=()=>{const P=innerHeight>innerWidth;g.style.width=g.style.left=g.style.translate='';let r=g.getBoundingClientRect(),h=r.height,w=h*(P?1.3:1.7);
 if(P){g.style.width=(r.width-w-12)+'px';if(k==='earn'){g.style.left=r.left+'px';g.style.translate='0 0'}else g.style.justifySelf=g.style.alignSelf='start'}else g.style.alignSelf=''
-if(X&&!P){r=document.querySelector('.bk').getBoundingClientRect();h=Math.min(h,r.height);w=h*1.7;b.style.cssText=`left:${r.left-w-22}px;top:${r.bottom-h}px;width:${w}px;height:${h}px`;return}
+if(X&&!P){r=document.querySelector('.bk').getBoundingClientRect();h=Math.min(h,r.height);w=h*1.7;let x=r.left-w-22,y=r.bottom-h;
+// 放不下就移到書的上面，不蓋「文章」。用最長的那一句量，換行業時才不會跳來跳去
+const A=document.querySelector('.ar'),s=document.querySelector('#rs');if(A&&s){const o=s.textContent;s.textContent='接起來，馬上看到幾號出貨';const e=A.getBoundingClientRect().right;s.textContent=o;if(e+24>x){h=Math.min(h,64);w=h*1.7;x=r.right-w;y=r.top-h-12}}
+b.style.cssText=`left:${x}px;top:${y}px;width:${w}px;height:${h}px`;return}
 b.style.cssText=`left:${P?r.right-w:r.right+16}px;top:${r.top}px;width:${w}px;height:${h}px`};
 put();addEventListener('resize',put);document.fonts&&document.fonts.ready.then(put);setTimeout(put,600)})();

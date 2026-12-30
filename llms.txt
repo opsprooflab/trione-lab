@@ -12,5 +12,9 @@
 - [剛創業：一個人做官網和頻道]({{ '/earn.html' | absolute_url }})
 - [文教業：一頁看懂結構]({{ '/learn.html' | absolute_url }})
 
+## 小測驗
+- [你在 AI 哪一層？]({{ '/quiz.html' | absolute_url }}): 5 題有或還沒，看你用 AI 用到哪一層，附往上一層可以直接複製的指令
+- [Which floor of AI are you on?]({{ '/quiz-en.html' | absolute_url }}): the same quiz in English
+
 ## 免費技能包
 - [㗊品 TRIONE 技能包（GitHub）](https://github.com/opsprooflab/trione-skills): 把簡報、標準作業或一個點子做成兩頁網站，有中文版和英文版，Claude、ChatGPT、Gemini 都能用，授權 CC BY 4.0
